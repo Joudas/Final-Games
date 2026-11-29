@@ -318,6 +318,36 @@
         "name": "kenney_space-shooter-remastered/PNG/Power-ups/powerupBlue_shield.png",
         "smoothed": true,
         "userAdded": false
+      },
+      {
+        "file": "assets/Star Fox - OST - Title Screen [M70Rxh9QqXw].mp3",
+        "kind": "audio",
+        "metadata": "",
+        "name": "assets/Star Fox - OST - Title Screen [M70Rxh9QqXw].mp3",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Star Fox - OST - Arrange Version Main Theme [ZmM99v_th7k].mp3",
+        "kind": "audio",
+        "metadata": "",
+        "name": "assets/Star Fox - OST - Arrange Version Main Theme [ZmM99v_th7k].mp3",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Star Fox Restored - Corneria [kyYdm54Nx3s].mp3",
+        "kind": "audio",
+        "metadata": "",
+        "name": "assets/Star Fox Restored - Corneria [kyYdm54Nx3s].mp3",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
       }
     ]
   },
@@ -1090,6 +1120,34 @@
         ]
       },
       "events": [
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "SceneJustBegins"
+              },
+              "parameters": [
+                ""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "PlayMusicOnChannel"
+              },
+              "parameters": [
+                "",
+                "assets/Star Fox - OST - Title Screen [M70Rxh9QqXw].mp3",
+                "1",
+                "80",
+                "80",
+                "1"
+              ]
+            }
+          ]
+        },
         {
           "type": "BuiltinCommonInstructions::Standard",
           "conditions": [
@@ -3255,6 +3313,19 @@
           "actions": [
             {
               "type": {
+                "value": "PlayMusicOnChannel"
+              },
+              "parameters": [
+                "",
+                "assets/Star Fox Restored - Corneria [kyYdm54Nx3s].mp3",
+                "1",
+                "",
+                "80",
+                "1"
+              ]
+            },
+            {
+              "type": {
                 "value": "AnimatableCapability::AnimatableBehavior::SetIndex"
               },
               "parameters": [
@@ -4689,6 +4760,34 @@
           "conditions": [
             {
               "type": {
+                "value": "SceneJustBegins"
+              },
+              "parameters": [
+                ""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "PlayMusicOnChannel"
+              },
+              "parameters": [
+                "",
+                "assets/Star Fox - OST - Arrange Version Main Theme [ZmM99v_th7k].mp3",
+                "1",
+                "80",
+                "80",
+                "1"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
                 "value": "IsCursorOnObject"
               },
               "parameters": [
@@ -5401,6 +5500,34 @@
         ]
       },
       "events": [
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "SceneJustBegins"
+              },
+              "parameters": [
+                ""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "PlayMusicOnChannel"
+              },
+              "parameters": [
+                "",
+                "assets/Star Fox - OST - Arrange Version Main Theme [ZmM99v_th7k].mp3",
+                "1",
+                "",
+                "80",
+                "1"
+              ]
+            }
+          ]
+        },
         {
           "type": "BuiltinCommonInstructions::Standard",
           "conditions": [
